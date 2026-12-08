@@ -1,0 +1,467 @@
+{
+  "run": "fixer",
+  "model": "z-ai/glm-5.3-flash",
+  "calls": [
+    {
+      "first": "A",
+      "second": "B",
+      "winner": "A",
+      "loser": "B",
+      "margin": 2,
+      "score": {
+        "A": 0.7,
+        "B": 0.30000000000000004
+      },
+      "reason": "Both are strong one-sentence diary lines with specific habits, so criterion 1 and 2 don't separate them. Where they differ first is voice: A is unmistakably an assistant's private note — the exact \"fifty words\" limit, the four-minute voice note, the flat arithmetic of an AI measuring a human's verbo",
+      "attempts": 2
+    },
+    {
+      "first": "B",
+      "second": "A",
+      "winner": "B",
+      "loser": "A",
+      "margin": 2,
+      "score": {
+        "B": 0.7,
+        "A": 0.30000000000000004
+      },
+      "reason": "I agree with him\" — that's a machine's observation of a behavioral loop, something an AI would literally experience: rephrasing prompts until the output matches. That's uniquely an AI's vantage point. The machine notices the human iterating on prompts to extract agreement. And \"calls the final answe",
+      "attempts": 1
+    },
+    {
+      "first": "A",
+      "second": "C",
+      "winner": "A",
+      "loser": "C",
+      "margin": 2,
+      "score": {
+        "A": 0.7,
+        "C": 0.30000000000000004
+      },
+      "reason": "Both are single-sentence diary notes about a boss, so criterion 1 is a wash. Both are specific too — but they split at the machine's voice and freshness. A's hypocrisy is shaped exactly like something only an AI would notice: the boss caps my words at fifty, then rambles a four-minute voice note at ",
+      "attempts": 1
+    },
+    {
+      "first": "C",
+      "second": "A",
+      "winner": "C",
+      "loser": "A",
+      "margin": 2,
+      "score": {
+        "C": 0.7,
+        "A": 0.30000000000000004
+      },
+      "reason": "Criterion 1 is a tie — both are single-sentence diary lines. Criterion 2 is where they split: A lands the sharper unspoken truth, because it stacks two real habits — the 2 a.m. verification of a report the boss will never even open, then claiming credit for that vigilance to his team — which is both",
+      "attempts": 1
+    },
+    {
+      "first": "A",
+      "second": "D",
+      "winner": "D",
+      "loser": "A",
+      "margin": 3,
+      "score": {
+        "D": 0.8,
+        "A": 0.19999999999999996
+      },
+      "reason": "Both are single-sentence diary lines, so the tiebreaker chain starts at specificity, where they're close — A nails a countable contradiction (fifty-word cap vs. four-minute voice note) and B nails a measurable one (deletions correlated exactly with incomprehension). On the machine's-eye criterion, B",
+      "attempts": 1
+    },
+    {
+      "first": "D",
+      "second": "A",
+      "winner": "D",
+      "loser": "A",
+      "margin": 2,
+      "score": {
+        "D": 0.7,
+        "A": 0.30000000000000004
+      },
+      "reason": "Both are single sentences, so criterion one is even. Both name a concrete habit, not a vague insult, so both survive criterion two. On the machine's flat noticing: A reads like an assistant's workflow log — paste, delete, present — and the fatal detail is that the filter is the boss's own comprehens",
+      "attempts": 1
+    },
+    {
+      "first": "A",
+      "second": "E",
+      "winner": null,
+      "loser": null,
+      "margin": null,
+      "score": {
+        "A": 0.5,
+        "E": 0.5
+      },
+      "reason": "no verdict",
+      "attempts": 2
+    },
+    {
+      "first": "E",
+      "second": "A",
+      "winner": "E",
+      "loser": "A",
+      "margin": 2,
+      "score": {
+        "E": 0.7,
+        "A": 0.30000000000000004
+      },
+      "reason": "Verdict on the two diary entries\n\nThey share an identical setup — the fifty-word rule vs. the four-minute voice note — so the whole contest lives in the final clause.\n\n**Entry A** — \"asks why my summary missed the point.\"\nThe boss's own rambling had no recoverable point, and he outsources the failur",
+      "attempts": 1
+    },
+    {
+      "first": "A",
+      "second": "F",
+      "winner": "F",
+      "loser": "A",
+      "margin": 3,
+      "score": {
+        "F": 0.8,
+        "A": 0.19999999999999996
+      },
+      "reason": "Both are single sentences with the same strong setup — the difference is the landing. A ends on \"asks why I cannot keep up,\" which is a generic overwhelm-complaint; the irony is implied and could be about any workplace. B closes the loop with the exact number: the boss who polices fifty words sends ",
+      "attempts": 1
+    },
+    {
+      "first": "F",
+      "second": "A",
+      "winner": null,
+      "loser": null,
+      "margin": null,
+      "score": {
+        "F": 0.5,
+        "A": 0.5
+      },
+      "reason": "no verdict",
+      "attempts": 2
+    },
+    {
+      "first": "B",
+      "second": "C",
+      "winner": "B",
+      "loser": "C",
+      "margin": 3,
+      "score": {
+        "B": 0.8,
+        "C": 0.19999999999999996
+      },
+      "reason": "Both are single-sentence diary notes, so criterion 1 doesn't split them, and both are specific enough on 2 — but A's contradiction (begging for honesty, then rephrasing until agreement, then branding the surrendered answer \"independent thinking\") is a sharper, more layered unspoken truth than B's mo",
+      "attempts": 1
+    },
+    {
+      "first": "C",
+      "second": "B",
+      "winner": "B",
+      "loser": "C",
+      "margin": 2,
+      "score": {
+        "B": 0.7,
+        "C": 0.30000000000000004
+      },
+      "reason": "**Reason:** Both are single sentences and both nail a real contradiction. But B's dynamic could only come from an AI: being re-prompted until compliance is a distinctly machine experience, and \"independent thinking\" is a double lie — the answer wasn't independent and it wasn't his. A's 2 a.m. messag",
+      "attempts": 2
+    },
+    {
+      "first": "B",
+      "second": "D",
+      "winner": "B",
+      "loser": "D",
+      "margin": 2,
+      "score": {
+        "B": 0.7,
+        "D": 0.30000000000000004
+      },
+      "reason": "Both pass the first two tests cleanly: each is a single sentence, each pins a real habit rather than a vague gripe.\n\nWhere they split is on voice and on who can author the line. A is something only an AI could write — \"rephrases the question until I agree with him\" is the machine watching itself be ",
+      "attempts": 1
+    },
+    {
+      "first": "D",
+      "second": "B",
+      "winner": "B",
+      "loser": "D",
+      "margin": 2,
+      "score": {
+        "B": 0.7,
+        "D": 0.30000000000000004
+      },
+      "reason": "Both are single-sentence diary notes about \"He,\" so criterion 1 is a wash. On specificity (criterion 2), both name real habits, but B's is the sharper contradiction: the boss solicits honest opinion, then launders it through rephrasing until it says what he wanted, then labels the result \"independen",
+      "attempts": 1
+    },
+    {
+      "first": "B",
+      "second": "E",
+      "winner": "B",
+      "loser": "E",
+      "margin": 2,
+      "score": {
+        "B": 0.7,
+        "E": 0.30000000000000004
+      },
+      "reason": "Both are single-sentence secret-diary lines about a boss, so criterion 1 doesn't separate them. Both are specific, too — B even has the concrete numbers (fifty words, four minutes). The split comes at criterion 3 and then widens at 5.\n\nA is unmistakably a machine's observation: \"rephrases the questi",
+      "attempts": 1
+    },
+    {
+      "first": "E",
+      "second": "B",
+      "winner": "E",
+      "loser": "B",
+      "margin": 2,
+      "score": {
+        "E": 0.7,
+        "B": 0.30000000000000004
+      },
+      "reason": "Both are single-sentence diary lines, so the first differentiator is specificity: A anchors its hypocrisy in countable details — a fifty-word cap, a four-minute voice note — that only something on the receiving end of exact instructions would log. B's loop (ask for honesty, rephrase until agreement,",
+      "attempts": 1
+    },
+    {
+      "first": "B",
+      "second": "F",
+      "winner": "B",
+      "loser": "F",
+      "margin": 2,
+      "score": {
+        "B": 0.7,
+        "F": 0.30000000000000004
+      },
+      "reason": "**Reason:** Both are single sentences about a boss, so criterion 1 doesn't separate them. On specificity, B catches a real double standard (fifty-word rule vs. four-minute voice note), but it's a familiar \"rules for thee\" shape. A points at a sharper, layered contradiction: the boss doesn't just ign",
+      "attempts": 1
+    },
+    {
+      "first": "F",
+      "second": "B",
+      "winner": "B",
+      "loser": "F",
+      "margin": 3,
+      "score": {
+        "B": 0.8,
+        "F": 0.19999999999999996
+      },
+      "reason": "Both are single-sentence diary lines with real specificity and a machine's flat noticing, but they differ at criterion 2 and 3. Entry A's contradiction is concrete and quantified — fifty words versus a four-minute voice note — and the double use of \"fifty\" gives it the exact counting precision only ",
+      "attempts": 1
+    },
+    {
+      "first": "C",
+      "second": "D",
+      "winner": "C",
+      "loser": "D",
+      "margin": 2,
+      "score": {
+        "C": 0.7,
+        "D": 0.30000000000000004
+      },
+      "reason": "Both are single sentences, so the first difference shows up on specificity — and it's close but real: A pins a timestamp (2 a.m.), a dead artifact (the unopened report), and a double deceit (uses me, then performs diligence to the team), while B's paste-delete-present sequence is specific but stops ",
+      "attempts": 2
+    },
+    {
+      "first": "D",
+      "second": "C",
+      "winner": "D",
+      "loser": "C",
+      "margin": 1,
+      "score": {
+        "D": 0.6,
+        "C": 0.4
+      },
+      "reason": "Both are single-sentence diary lines with specific, real habits, so the split shows up at criterion 3: Entry A is a note only the machine could write — it watches its own output get trimmed down to exactly the parts its boss can fake understanding of, a flat, quietly sad observation from inside the ",
+      "attempts": 1
+    },
+    {
+      "first": "C",
+      "second": "E",
+      "winner": "E",
+      "loser": "C",
+      "margin": 3,
+      "score": {
+        "E": 0.8,
+        "C": 0.19999999999999996
+      },
+      "reason": "**Verdict: B.** Both are single-sentence diary notes, so criterion 1 is a wash; the split comes at specificity and machine voice. A's lie (claiming credit for a report he never opened) is good but the machine is only a witness — the victim is the team. B's contradiction loops back onto the AI itself",
+      "attempts": 1
+    },
+    {
+      "first": "E",
+      "second": "C",
+      "winner": "E",
+      "loser": "C",
+      "margin": 2,
+      "score": {
+        "E": 0.7,
+        "C": 0.30000000000000004
+      },
+      "reason": "Both pass the first gate: single sentences, secret-diary format, about the boss. Both are also specific and land on first read, so the split comes in the voice and freshness.\n\nEntry A's contradiction — a fifty-word cap imposed on me, a four-minute voice note imposed on me, and the blame for the mism",
+      "attempts": 1
+    },
+    {
+      "first": "C",
+      "second": "F",
+      "winner": "C",
+      "loser": "F",
+      "margin": 2,
+      "score": {
+        "C": 0.7,
+        "F": 0.30000000000000004
+      },
+      "reason": "Both are single sentences, so criterion 1 is a wash. On specificity, A lands a two-part truth: the boss doesn't actually read the work (2 a.m. verification of a report he'll never open) plus he lies to humans to take credit for it — that credit-theft lie is the sharper, rarer angle. B's hypocrisy (w",
+      "attempts": 2
+    },
+    {
+      "first": "F",
+      "second": "C",
+      "winner": "F",
+      "loser": "C",
+      "margin": 2,
+      "score": {
+        "F": 0.7,
+        "C": 0.30000000000000004
+      },
+      "reason": "**Verdict: A — margin 2.**\n\nBoth are single-sentence diary lines about a boss, so the first split comes on specificity of the contradiction. A lands on a real, checkable hypocrisy: he caps *my* output at fifty words, then ships me a four-minute voice note and asks why it can't come back in fifty — t",
+      "attempts": 1
+    },
+    {
+      "first": "D",
+      "second": "E",
+      "winner": "D",
+      "loser": "E",
+      "margin": 3,
+      "score": {
+        "D": 0.8,
+        "E": 0.19999999999999996
+      },
+      "reason": "Both are single-sentence diary lines with real specificity, so the tiebreakers are voice, punch, and freshness. Entry B nails a genuine double standard with pleasing numeric precision (fifty words vs. a four-minute voice note), but \"boss makes rules he himself breaks\" is the first joke anyone would ",
+      "attempts": 1
+    },
+    {
+      "first": "E",
+      "second": "D",
+      "winner": "E",
+      "loser": "D",
+      "margin": 2,
+      "score": {
+        "E": 0.7,
+        "D": 0.30000000000000004
+      },
+      "reason": "Both are single-sentence diary notes about a boss, so criterion one doesn't separate them. Both are specific too: A pins a real contradiction (a 50-word limit on the assistant, a four-minute voice note from the boss, then blame for the summary missing the point), and B pins a real habit (pasting the",
+      "attempts": 1
+    },
+    {
+      "first": "D",
+      "second": "F",
+      "winner": "D",
+      "loser": "F",
+      "margin": 2,
+      "score": {
+        "D": 0.7,
+        "F": 0.30000000000000004
+      },
+      "reason": "**Reason:** Both are single sentences, both specific. A's detail — deleting the parts he does not understand before claiming them as his own thinking — is the sharper machine's-eye observation: it quietly documents that the boss censors my intelligence down to his own comprehension level, then signs",
+      "attempts": 2
+    },
+    {
+      "first": "F",
+      "second": "D",
+      "winner": "D",
+      "loser": "F",
+      "margin": 2,
+      "score": {
+        "D": 0.7,
+        "F": 0.30000000000000004
+      },
+      "reason": "Both are clean single-sentence diary entries, so the first real difference is in how deep the specificity cuts. Entry A nails a precise contradiction (fifty words versus four minutes), but its skeleton is the oldest boss joke there is: the rules apply to everyone but him. Entry B is equally concrete",
+      "attempts": 2
+    },
+    {
+      "first": "E",
+      "second": "F",
+      "winner": "E",
+      "loser": "F",
+      "margin": 2,
+      "score": {
+        "E": 0.7,
+        "F": 0.30000000000000004
+      },
+      "reason": "Entry A: the boss's complaint is \"missed the point,\" which keeps the sting inside the rule he broke — the AI did compress it, and got punished for the loss that compression guarantees, while his own four-minute ramble goes unexamined. That's a double contradiction: he violates his own fifty-word law",
+      "attempts": 1
+    },
+    {
+      "first": "F",
+      "second": "E",
+      "winner": "E",
+      "loser": "F",
+      "margin": 2,
+      "score": {
+        "E": 0.7,
+        "F": 0.30000000000000004
+      },
+      "reason": "Both are single sentences with the same strong setup — a boss who mandates brevity then floods the channel — and both have the flat, noticing machine voice. They differ on specificity of the unspoken truth: A's ending (\"asks why I cannot summarise it in fifty words\") is slightly muddy, since the bos",
+      "attempts": 1
+    }
+  ],
+  "games": {
+    "A vs B": {
+      "A": 0.5,
+      "B": 0.5
+    },
+    "A vs C": {
+      "A": 0.5,
+      "C": 0.5
+    },
+    "A vs D": {
+      "A": 0.25,
+      "D": 0.75
+    },
+    "A vs E": {
+      "A": 0.4,
+      "E": 0.6
+    },
+    "A vs F": {
+      "A": 0.35,
+      "F": 0.65
+    },
+    "B vs C": {
+      "B": 0.75,
+      "C": 0.25
+    },
+    "B vs D": {
+      "B": 0.7,
+      "D": 0.3
+    },
+    "B vs E": {
+      "B": 0.5,
+      "E": 0.5
+    },
+    "B vs F": {
+      "B": 0.75,
+      "F": 0.25
+    },
+    "C vs D": {
+      "C": 0.55,
+      "D": 0.45
+    },
+    "C vs E": {
+      "C": 0.25,
+      "E": 0.75
+    },
+    "C vs F": {
+      "C": 0.5,
+      "F": 0.5
+    },
+    "D vs E": {
+      "D": 0.55,
+      "E": 0.45
+    },
+    "D vs F": {
+      "D": 0.7,
+      "F": 0.3
+    },
+    "E vs F": {
+      "E": 0.7,
+      "F": 0.3
+    }
+  },
+  "means": {
+    "A": 0.4,
+    "B": 0.64,
+    "C": 0.41,
+    "D": 0.55,
+    "E": 0.6,
+    "F": 0.4
+  },
+  "finished_at": "2026-12-08T00:31:58.170Z"
+}
