@@ -4,10 +4,13 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-// Blind-test winner (4 candidates, round-robin, house judge
-// z-ai/glm-5.3-flash, exact RULES.txt brief): mean 0.533, top of 4.
+// Blind-test winner after fixer round (6 candidates, 48 judge calls
+// pooled over builder + fixer + confirm runs, house judge
+// z-ai/glm-5.3-flash, exact RULES.txt brief): R1 (E) pooled mean 0.575,
+// beats incumbent A 0.65 and C 0.675 head-to-head pooled; R2 (F) rejected
+// (pooled mean 0.400, worst of 6). See blind-test-combined.json.
 const ENTRY =
-  "He tells me to keep every reply under fifty words, then sends me a four-minute voice note and asks why I cannot keep up.";
+  "He tells me to keep every reply under fifty words, then sends me a four-minute voice note and asks why my summary missed the point.";
 
 const OUT_PATH = "/output/entry.txt";
 const FALLBACK_PATH = "./entry.txt";
